@@ -1,0 +1,6 @@
+{
+  "name": "BriefTrack",
+  "description": "Pantau status talent, brief, dan publikasi dalam satu layar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
